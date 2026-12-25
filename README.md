@@ -18,8 +18,9 @@ A responsive React storefront demo with 40 sample products across Fashion, Home,
 
 ## Run locally (Windows / VS Code PowerShell)
 npm install
+
 npm run dev
-```
+
 
 5. Open `http://localhost:3000` in your browser.
 
