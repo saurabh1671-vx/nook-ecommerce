@@ -17,12 +17,6 @@ A responsive React storefront demo with 40 sample products across Fashion, Home,
 - Internet connection for externally hosted Unsplash product images and Google Fonts
 
 ## Run locally (Windows / VS Code PowerShell)
-1. Extract the ZIP.
-2. Open the extracted `eCommerce-website-main` folder in VS Code.
-3. Open **Terminal → New Terminal**.
-4. Run:
-
-```powershell
 npm install
 npm run dev
 ```
